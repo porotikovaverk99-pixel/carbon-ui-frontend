@@ -1,0 +1,6 @@
+.sensors_page {
+    padding-top: 20px;
+
+    display: flex;
+    gap: 24px;
+}

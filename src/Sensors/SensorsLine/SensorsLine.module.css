@@ -1,0 +1,36 @@
+.sensors {
+    display: flex;
+    width: 100%;
+    margin-top: 10px;
+    height: 45px;
+}
+
+.btn {
+    width: 100%;
+    margin-left: 10px;
+    height: 35px;
+    margin-top: auto;
+    margin-bottom: auto;
+    background-color: #fff;
+    border: 1px solid #E6E6E6;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    color: #373741;
+}
+
+.active {
+    border: 1px solid #3AB15A;
+}
+
+.header {
+    white-space: nowrap;
+    margin-top: auto;
+    margin-bottom: auto;
+    font-size: 15px;
+    color: #373741;
+    font-family: sans-serif;
+
+    margin-left: 5px;
+    width: 100%;
+}

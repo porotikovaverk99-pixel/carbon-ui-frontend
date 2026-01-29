@@ -1,0 +1,163 @@
+.container {
+}
+
+/* 🔥 Адаптивная сетка через CSS Grid */
+.cardsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(322px, 1fr));
+    gap: 24px;
+    align-items: stretch;
+    justify-content: start; /* 🔥 Прижимаем карточки к левому краю */
+}
+
+/* 🔥 Адаптивная сетка через CSS Grid */
+.cardsGrid1 {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 24px;
+    align-items: stretch;
+    justify-content: start; /* 🔥 Прижимаем карточки к левому краю */
+}
+
+/* Стили обёрток карточек */
+.cardWrapper,
+.staticCard {
+    width: 100%;
+    max-width: 500px;
+    min-width: 322px;
+}
+
+/* Стили обёрток карточек */
+.cardWrapper1,
+.staticCard1 {
+    width: 100%;
+    max-width: 710px;
+    min-width: 350px;
+}
+
+/* Стили навигации — скрыты, так как карусель не используется */
+.navigation {
+    display: none;
+}
+
+/* Стили стрелок (если понадобятся позже) */
+.navButton {
+    width: 50px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    color: white;
+    border-radius: 3px;
+    border: 1px solid #ECEDEF;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.navButton:hover:not(.disabled) {
+    background-color: #FDFDFD;
+}
+
+.navButton.disabled {
+    cursor: not-allowed;
+}
+
+.arrowIcon {
+    width: 24px;
+    height: 24px;
+}
+
+.navButton:not(.disabled) .arrowIcon {
+    color: #717171;
+}
+
+.navButton.disabled .arrowIcon {
+    color: #E2E2E3;
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 768px) {
+
+    .cardWrapper,
+.staticCard,
+.cardWrapper1,
+.staticCard1 {
+    width: 100%;
+    max-width: 448px;
+    min-width: 288px;
+}
+
+/* 🔥 Адаптивная сетка через CSS Grid */
+.cardsGrid {
+
+    grid-template-columns: repeat(auto-fill, minmax(288px, 1fr));
+    gap: 14px;
+}
+
+/* 🔥 Адаптивная сетка через CSS Grid */
+.cardsGrid1 {
+
+    grid-template-columns: repeat(auto-fill, minmax(288px, 1fr));
+    gap: 14px;
+}
+
+
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 622px) {
+
+    .cardWrapper,
+.staticCard,
+.cardWrapper1,
+.staticCard1 {
+    width: 100%;
+    max-width: 470px;
+    min-width: 230px;
+}
+
+    /* 🔥 Адаптивная сетка через CSS Grid */
+.cardsGrid {
+
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 14px;
+}
+
+/* 🔥 Адаптивная сетка через CSS Grid */
+.cardsGrid1 {
+
+    grid-template-columns: repeat(auto-fill, minmax(288px, 1fr));
+    gap: 14px;
+}
+
+
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 420px) {
+
+    /* Стили обёрток карточек */
+.cardWrapper1,
+.staticCard1 {
+    width: 100%;
+    max-width: 710px;
+    min-width: 250px;
+}
+
+    /* 🔥 Адаптивная сетка через CSS Grid */
+.cardsGrid {
+
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+}
+
+/* 🔥 Адаптивная сетка через CSS Grid */
+.cardsGrid1 {
+
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 14px;
+}
+
+
+}

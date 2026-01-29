@@ -1,0 +1,189 @@
+.tabs_block {
+    margin-top: auto;
+    margin-bottom: auto;
+    border: 1px solid #ECEDEF;
+    height: 36px;
+    margin-bottom: 16px;
+    width: fit-content; /* Основное изменение - ширина по содержимому */
+    display: inline-block; /* Чтобы блок не растягивался на всю ширину */
+    white-space: nowrap; /* Запрещаем перенос содержимого */
+}
+
+
+.tab {
+    background-color: #fff;
+    color: #373741;
+    font-size: 14px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+
+    height: 35px;
+}
+
+
+.active {
+    color: #fff;
+    font-size: 14px;
+    font-family: sans-serif;
+    background-color: #5BC7FF;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+    height: 36px;
+}
+
+
+.create {
+    color: #018ED7;
+}
+
+.tabs_block1 {
+    margin-top: auto;
+    margin-bottom: auto;
+    height: 36px;
+    white-space: nowrap;
+    display: flex; /* Растягиваем табы на всю ширину */
+    width: 100%; /* Занимаем всю доступную ширину */
+    background-color: #F6F8FB;
+    margin: 0px;
+    padding: 0px;
+
+}
+
+.tab1 {
+    background-color: #F6F8FB;
+    color: #373741;
+    font-size: 14px;
+    font-family: sans-serif;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    height: 30px;
+    flex: 1; /* Равномерное распределение ширины */
+    text-align: center;
+    position: relative;
+    border-bottom: 1px solid #ECEDEF;
+}
+
+.noactive1 {
+    height: 30px;
+    padding-top: 4px;
+    margin-top: 12px;
+}
+
+
+.active1 {
+    color: #307EC0;
+    font-size: 14px;
+    font-family: sans-serif;
+    background-color: #fff;
+    position: relative;
+    /* Закругленная рамка сверху */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border: 1px solid #ECEDEF;
+    border-bottom: none;
+    height: 100%;
+    /* Смещаем вниз чтобы перекрыть нижнюю границу */
+    margin-top: 5px;
+    height: 25px;
+    background-color: #fff;
+}
+
+/* Закругленные углы и стили для ПРАВОГО соседнего таба */
+.active1 + .tab1 {
+    border-bottom-left-radius: 6px;
+    border-left: 1px solid #ECEDEF;
+}
+
+/* Закругленные углы и стили для ЛЕВОГО соседнего таба */
+.tab1:has(+ .active1) {
+    border-bottom-right-radius: 6px;
+    border-right: 1px solid #ECEDEF;
+}
+
+/* Альтернатива для браузеров, не поддерживающих :has() */
+.tab1.prev-active {
+    border-bottom-right-radius: 6px;
+    border-right: 1px solid #ECEDEF;
+}
+
+/* Убираем двойные границы между табами */
+.tab1:not(:first-child) {
+    margin-left: -1px;
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (≤500px) === */
+@media (max-width: 500px) {
+    .tabs_block1 {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0;
+        padding: 0;
+        height: auto;
+        gap: 8px; /* Важно: отступы между табами мы будем делать через border */
+    }
+
+    .tab1 {
+        background-color: #fff;
+        color: #373741;
+        font-size: 13px;
+        font-family: 'Onest Regular', sans-serif; /* 👈 Используй свой шрифт */
+        cursor: pointer;
+        padding: 10px 4px; /* Горизонтальный паддинг — для удобства клика */
+        height: auto;
+        flex: 0 0 calc((100% - 16px) / 3); /* 👈 КЛЮЧЕВОЕ: фиксированная ширина 33.33% */
+        text-align: center;
+        position: relative;
+        border-bottom: none;
+        box-sizing: border-box;
+        min-width: 0; /* 👈 Позволяет сжиматься, если нужно */
+         border: 1px solid #ECEDEF;
+        border-radius: 4px;
+        margin: 0px;
+    }
+
+    /* Скрываем вертикальные границы между табами */
+    .tab1:not(:last-child) {
+        border-right: 1px solid #ECEDEF;
+    }
+
+    /* === АКТИВНЫЙ ТАБ === */
+    .active1 {
+        color: #307EC0;
+        font-size: 14px;
+        font-family: 'Onest Regular', sans-serif;
+        background-color: #fff;
+        border: 1px solid #ECEDEF;
+        border-bottom: 1px solid #ECEDEF;
+        border-radius: 4px;
+        box-sizing: border-box;
+
+    }
+
+    /* Убираем нижнюю границу у активного — она уже есть в border-bottom */
+    .active1 {
+        border-bottom: 1px solid #ECEDEF;
+    }
+
+    /* 👇 Делаем так, чтобы активный таб "перекрывал" границы соседей */
+    .active1 + .tab1,
+    .tab1.prev-active {
+        border-left: 1px solid #ECEDEF;;
+    }
+
+    /* 👇 Для браузеров без :has() — добавляй класс .prev-active через JS */
+    .tab1.next-active {
+        border-right: none;
+    }
+
+    /* Убираем двойные границы между табами */
+.tab1:not(:first-child) {
+    margin-left: 0px;
+}
+}

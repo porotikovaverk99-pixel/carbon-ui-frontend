@@ -1,0 +1,59 @@
+.tabs_block {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.tab {
+    background-color: #fff;
+    width: 100%;
+    height: 40px;
+    text-align: left;
+    border-radius: 9px;
+    color: #7F7F7F;
+    font-size: 14px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    border: none;
+    cursor: pointer;
+    padding: 12px;
+}
+
+.active {
+    color: #373741;
+    font-size: 15px;
+    background-color: #BEF2BE;
+    font-family: sans-serif;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+}
+
+.input {
+    width: 100%;
+}
+
+.line {
+    margin-top: 16px;
+    margin-bottom: 16px;
+    border: 1px solid #97BDEB;
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 768px) {
+
+    .tab {
+
+    font-size: 13px;
+
+}
+
+    .active {
+
+    font-size: 14px;
+
+}
+
+}

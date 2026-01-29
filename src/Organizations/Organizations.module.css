@@ -1,0 +1,133 @@
+
+.main_block {
+    text-align: center;
+}
+
+.btn_save {
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    background-color: #84CC8D;
+    justify-content: center;
+    margin-top: 5px;
+    cursor: pointer;
+    color: #fff;
+    width: 200px;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+}
+
+.btn_change {
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    background-color: #84CC8D;
+    justify-content: center;
+    margin-top: 5px;
+    cursor: pointer;
+    color: #fff;
+    width: 100%;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+}
+
+.btn_cancel {
+    text-align: center;
+    border: 1px solid #E7E7E7;
+    border-radius: 3px;
+    background-color: #fff;
+    justify-content: center;
+    margin-top: 5px;
+    cursor: pointer;
+    color: #373741;
+    width: 200px;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-left: 16px;
+}
+
+.content {
+    margin-bottom: 12px;
+}
+
+.contentModal {
+    margin-bottom: 2px;
+}
+
+.error {
+    color: #DD3F4E;
+    visibility: hidden;
+    font-size: 12px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-bottom: 0px;
+
+}
+
+.error_visible {
+    visibility: visible
+}
+
+.not_found {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.text_not_found {
+    color: #7F7E7F;
+    font-size: 14px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+}
+
+.data {
+    text-align: left;
+}
+
+.text_add {
+    color: #7F7E7F;
+    font-size: 15px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    color: #018ED7;
+    cursor: pointer;
+}
+
+.radioGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.radioLabel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 8px 0;
+}
+
+.radioInput {
+    margin: 0;
+    cursor: pointer;
+}

@@ -1,0 +1,109 @@
+.top_panel {
+    display: flex;
+    height: 35px;
+    background-color: #fff;
+    border-bottom: 1px solid #ECEDEF;
+    padding: 12px 28px 12px 28px;
+    align-items: center;
+    justify-content: center;
+    -webkit-box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+-moz-box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+}
+
+.logo {
+    width: 38px;
+    height: 35px;
+    margin-right: 15px;
+}
+
+.enter {
+    border-radius: 30px;
+    background-color: #BEF2BE;
+    border: none;
+    cursor: pointer;
+    height: 100%;
+    padding: 2px 16px;
+}
+
+.lang {
+    border-radius: 30px;
+    background-color: #BEF2BE;
+    border: none;
+    cursor: pointer;
+    height: 100%;
+    margin-right: 10px;
+    padding: 2px 16px;
+}
+
+.right_block {
+    margin-right: 0;
+    margin-left: auto;
+    height: 100%;
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 768px) {
+    .top_panel {
+        padding: 12px 18px 12px 18px; /* Слегка уменьшили отступы */
+        height: 36px; /* Немного увеличили высоту — удобнее для пальца */
+        min-height: 36px;
+    }
+
+    .logo {
+        width: 34px;
+        height: 34px;
+        margin-right: 6px;
+
+    }
+
+    .enter,
+    .lang {
+        font-size: 13px; /* Только чуть меньше — читаемо! */
+        padding: 2px 12px;
+
+    }
+
+    .lang {
+        margin-right: 10px;
+    }
+
+    .right_block {
+        gap: 6px;
+        height: 80%;
+    }
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 450px) {
+    .top_panel {
+        padding: 10px 16px 10px 16px; /* Слегка уменьшили отступы */
+        height: 38px; /* Немного увеличили высоту — удобнее для пальца */
+        min-height: 38px;
+    }
+
+    .logo {
+        width: 34px;
+        height: 34px;
+        margin-right: 2px;
+
+    }
+
+    .enter,
+    .lang {
+        font-size: 13px; /* Только чуть меньше — читаемо! */
+        padding: 2px 12px;
+
+    }
+
+    .lang {
+        margin-right: 8px;
+    }
+
+    .right_block {
+        gap: 6px;
+        height: 80%;
+    }
+}
+
+

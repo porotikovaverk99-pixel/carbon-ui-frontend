@@ -1,0 +1,150 @@
+.content_block {
+    margin-bottom: 0px;
+    width: 100%;
+}
+
+.header {
+    font-size: 12px;
+    color: #7F7E7F;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-bottom: 4px;
+    margin-top: 0px;
+}
+
+.common_block {
+    margin-bottom: 0px;
+}
+
+.div_content {
+    border: 1px solid #EDEDED;
+    border-radius: 3px;
+    padding-left: 4px;
+    padding-right: 4px;
+    height: 36px;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 14px;
+    color: #373741;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+input:focus {
+    outline: none;
+}
+
+.error {
+    color: #DD3F4E;
+    visibility: hidden;
+    font-size: 12px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-bottom: 0px;
+
+}
+
+.div_content_error {
+    border-color: #DD3F4E;
+    margin-bottom: 0px;
+}
+
+.error_visible {
+    visibility: visible
+}
+
+
+
+.select_block {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0px;
+    width: 100%;
+
+}
+
+.select_header {
+    font-size: 12px;
+    color: #7F7E7F;
+    font-family: sans-serif;
+    margin-bottom: 4px;
+}
+
+select {
+    appearance: none;
+    width: 100%;
+
+    padding: 8px;
+    font-size: 13px;
+    color: #373741;
+    background-color: #fff;
+    border: 1px solid #EDEDED;
+    border-radius: 3px;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 14px;
+    height: 36px;
+
+}
+
+select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 768px) {
+    .filter_row {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .filter_item {
+        max-width: 100%;
+    }
+
+    .filters_block {
+        padding: 16px;
+    }
+
+    .div_content {
+    height: 32px;
+    font-size: 13px;
+}
+
+    .select_header {
+    font-size: 12px;
+    color: #7F7E7F;
+    font-family: sans-serif;
+    margin-bottom: 4px;
+}
+
+select {
+    appearance: none;
+    width: 100%;
+
+    padding: 8px;
+    font-size: 13px;
+     height: 34px;
+
+
+}
+
+.div_content {
+
+    height: 34px;
+
+}
+
+}

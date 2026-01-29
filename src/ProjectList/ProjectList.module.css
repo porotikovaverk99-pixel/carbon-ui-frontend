@@ -1,0 +1,203 @@
+.tableBlock {
+    margin-top: 16px;
+}
+
+.container {
+  margin: 20px 0;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate; /* Для работы border-radius */
+  border-spacing: 0;
+  border: 1px solid #ECEDEF;
+  border-radius: 9px;
+  overflow: hidden; /* Чтобы border-radius применялся к таблице */
+  font-size: 14px;
+  background-color: white;
+}
+
+.expandButton {
+    border-radius: 50%;
+    border: 1px solid #E6E6E6;
+    background-color: #fff;
+    text-align: center;
+    cursor: pointer;
+    font-size: 14px;
+  color: #373741;
+    font-family: sans-serif;
+    src: local("Onest Thin"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestThin1602-hint.ttf") format("ttf");
+}
+
+.minusButton {
+    border-radius: 50%;
+    border: 1px solid #307EC0;
+    background-color: #fff;
+    text-align: center;
+    cursor: pointer;
+    background-color: #C8E0F6;
+    font-size: 14px;
+  color: #373741;
+    font-family: sans-serif;
+    src: local("Onest Thin"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestThin1602-hint.ttf") format("ttf");
+}
+
+.expandedContent {
+    width: 100%;
+    display: flex;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+.expandedRow {
+    margin: 0;
+    padding: 0;
+
+}
+
+.newContent {
+
+    border-bottom: 1px solid #C8E0F6;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #F7FCFF;
+
+}
+
+.vertical_line {
+  border-left: 1px solid #C8E0F6;  /* Толщина, стиль и цвет линии */
+  height: 287px;               /* Высота линии */
+  margin: 0 0px;              /* Отступы вокруг линии */
+  margin-right: 0px;
+  margin-left: 10px;
+
+}
+
+.table th {
+  background-color: #F8FCFF;
+  font-size: 12px;
+    font-family: sans-serif;
+    color: #7F7E7F;
+    font-weight: 300;
+    src: local("Onest Thin"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestThin1602-hint.ttf") format("ttf");
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #E6E6E6;
+}
+
+.table td {
+  padding: 12px 15px;
+  text-align: left;
+  color: #373741;
+}
+
+.table tr:last-child td {
+  border-bottom: none; /* Убираем линию у последней строки */
+}
+
+.clickableRow:hover {
+  background-color: #F8FCFF;
+  cursor: pointer;
+}
+
+.loading,
+.empty {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+  border: 1px solid #E6E6E6;
+  border-radius: 9px;
+  background-color: white;
+}
+
+.error {
+  padding: 20px;
+  text-align: center;
+  color: #d32f2f;
+  border: 1px solid #E6E6E6;
+  border-radius: 9px;
+  background-color: white;
+}
+
+.counter {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.contextMenu {
+  background-color: white;
+  border: 1px solid #E6E6E6;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-width: 120px;
+}
+
+.contextMenuItem {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.contextMenuItem:hover {
+  background-color: #F8FCFF;
+}
+
+.row {
+  transition: background-color 0.2s ease; /* Плавное изменение цвета */
+  border-bottom: 1px solid #ECEDEF;
+  font-size: 14px;
+  color: #373741;
+    font-family: sans-serif;
+    src: local("Onest Thin"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestThin1602-hint.ttf") format("ttf");
+  height: 30px;
+}
+
+.statusActive {
+  transition: background-color 0.2s ease; /* Плавное изменение цвета */
+  border-bottom: 1px solid #E6E6E6;
+  font-size: 14px;
+  color: #373741;
+    font-family: sans-serif;
+    src: local("Onest Thin"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestThin1602-hint.ttf") format("ttf");
+}
+
+.statusEnd {
+  transition: background-color 0.2s ease; /* Плавное изменение цвета */
+  border-bottom: 1px solid #E6E6E6;
+  font-size: 14px;
+  color: #373741;
+    font-family: sans-serif;
+    src: local("Onest Thin"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestThin1602-hint.ttf") format("ttf");
+}
+
+.listRow {
+    border-bottom: 1px solid #C8E0F6;
+    background-color: #F7FCFF;
+    background-color: #E9F6FF;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #373741;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf")
+}
+
+.row:hover {
+  background-color: #F2F9FF; /* Цвет при наведении */
+  cursor: pointer; /* Изменение курсора */
+}

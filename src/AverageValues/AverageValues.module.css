@@ -1,0 +1,106 @@
+.common_block {
+    margin-bottom: 8px;
+}
+
+.common_values {
+    border: 1px solid #EDEBEB;
+    border-radius: 9px;
+    display: none;
+}
+
+.common_block_curr .common_values {
+    border: 1px solid #EDEBEB;
+    border-radius: 9px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    display: block;
+}
+
+.values {
+    display: flex;
+    margin: 20px;
+}
+
+.block_group {
+
+}
+
+.header {
+    font-size: 14px;
+    color: #7F7E7F;
+    font-family: sans-serif;
+  	margin: 0;
+  	width: 100%;
+  	white-space: nowrap;
+}
+
+.arrow {
+    border: solid #A3A3A3;
+    border-width: 0 2px 2px 0;
+    display: inline-block;
+    padding: 3px;
+    margin-right: 5px;
+  }
+
+  .up {
+    border: solid #373741;
+    border-width: 0 2px 2px 0;
+    transform: rotate(-135deg);
+    -webkit-transform: rotate(-135deg);
+    margin-top: auto;
+    margin-bottom: 16px;
+  }
+
+  .down {
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    margin-top: auto;
+    margin-bottom: 20px;
+  }
+
+.content {
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #373741;
+
+  	margin: 0;
+  	white-space: nowrap;
+}
+
+.block {
+    height: 45px;
+    border: 1px solid #EDEBEB;
+    border-radius: 9px;
+    padding: 0 12px 0 12px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.common_block_curr .block {
+    background-color: #BEF2BE;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-color: #C4ECC9;
+}
+
+.block_name {
+    font-size: 15px;
+    color: #373741;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-left: 5px;
+    width: 100%;
+}
+
+.common_block_curr .block_name {
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #000;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+}
+

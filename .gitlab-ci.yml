@@ -1,0 +1,55 @@
+variables:
+  # Имена контейнеров
+  DEV_CONTAINER: "dev-carbon-front"
+  PROD_CONTAINER: "prod-carbon-front"
+  # Порты для проброса: APP_PORT – порт приложения внутри контейнера,
+  # DEV_PORT – порт для тестового (dev) контейнера, PROD_PORT – для продакшена
+  PROD_PORT: "3010"
+  DEV_PORT: "3011"
+  APP_PORT: "3000"
+  # Тег для последней версии
+  IMAGE_LATEST_TAG: "latest"
+
+  DOCKER_IMAGE_NAME: "gitlab.kvantmaster.ru:5050/606/carbon/carbon_ui"
+
+stages:
+  - build
+  - deploy_dev
+  - deploy_prod
+
+default:
+  before_script:
+    - docker info                        # Проверка информации о Docker
+    - docker login ${REGISTRY_URL} -u ${REGISTRY_USER} -p ${REGISTRY_PASSWORD}  # Авторизация в реестре
+    - ls                                 # Просмотр содержимого директории (опционально)
+
+build_image:
+  stage: build
+  script:
+    - echo "Сборка Docker образа с тегом коммита ${CI_COMMIT_SHORT_SHA}..."
+    - docker build --no-cache --tag ${DOCKER_IMAGE_NAME}:${CI_COMMIT_SHORT_SHA} .
+    - echo "Тегирование образа как ${IMAGE_LATEST_TAG}..."
+    - docker tag ${DOCKER_IMAGE_NAME}:${CI_COMMIT_SHORT_SHA} ${DOCKER_IMAGE_NAME}:${IMAGE_LATEST_TAG}
+    - echo "Пуш Docker образов..."
+    - docker push ${DOCKER_IMAGE_NAME}:${CI_COMMIT_SHORT_SHA}
+    - docker push ${DOCKER_IMAGE_NAME}:${IMAGE_LATEST_TAG}
+
+#deploy_dev:
+#  stage: deploy_dev
+#  script:
+#    - echo "Запуск тестового (dev) контейнера..."
+#    - docker run -d --name ${DEV_CONTAINER} --restart=always -p ${DEV_PORT}:${APP_PORT} ${DOCKER_IMAGE_NAME}:${CI_COMMIT_SHORT_SHA}
+#    - echo "Тестовый контейнер запущен. Проверьте его доступ через VPN на порту ${DEV_PORT}."
+
+deploy_prod:
+  stage: deploy_prod
+#  when: manual
+  script:
+    - echo "Остановка предыдущего продакшен контейнера (если запущен)..."
+#    - docker stop ${DEV_CONTAINER} || true
+#    - docker rm ${DEV_CONTAINER} || true
+    - docker stop ${PROD_CONTAINER} || true
+    - docker rm ${PROD_CONTAINER} || true
+    - echo "Запуск нового продакшен контейнера..."
+    - docker run -d --name ${PROD_CONTAINER} --restart=always -p ${PROD_PORT}:${APP_PORT} ${DOCKER_IMAGE_NAME}:${CI_COMMIT_SHORT_SHA}
+    - echo "Новый продакшен контейнер запущен. Проверьте https://preview.kvantmaster.ru"

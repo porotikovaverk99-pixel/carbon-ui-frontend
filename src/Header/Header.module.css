@@ -1,0 +1,21 @@
+.header {
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #307EC0;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+    margin: 0px;
+    margin-bottom: 12px;
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 768px) {
+
+
+
+    .header {
+    font-size: 14px;
+}
+
+}

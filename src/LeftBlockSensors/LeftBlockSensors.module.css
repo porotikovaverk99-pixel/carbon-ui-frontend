@@ -1,0 +1,84 @@
+
+.left_block_sensors {
+  	flex: 1;
+    min-height: 547px;
+    padding: 0px;
+    background-color: #fff;
+    border: 1px solid #ECEDEF;
+    border-radius: 10px;
+    padding: 25px;
+    -webkit-box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+-moz-box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+
+}
+
+.common {
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100%;
+    width: 40%;
+
+
+}
+
+.image_container {
+    text-align: center;
+}
+
+.image {
+    margin-top: 30px;
+    width: 60px;
+    height: 60px;
+}
+
+.image_text {
+    color: #7F7E7F;
+    font-size: 16px;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+}
+
+.hidden {
+    display: none;
+}
+
+.hr {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #97BDEB;
+}
+
+/* Группа кнопки "Добавить" */
+.add_group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    height: 20px;
+}
+
+/* Кнопка "Добавить" */
+.add {
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    background-color: transparent;
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: #018ED7;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+/* Плюсик */
+.plus {
+    font-size: clamp(1rem, 4vw, 1.25rem); /* от 20px до 24px */
+    color: #018ED7;
+    margin-bottom: 25px;
+}

@@ -1,0 +1,17 @@
+.equipment {
+  padding: 24px 40px 24px 40px;
+}
+
+.register {
+    background-color: #84CC8D;
+    border: none;
+    width: 100%;
+    color: white;
+    border-radius: 3px;
+    height: 33px;
+    cursor: pointer;
+}
+
+.buttons_block {
+    margin-bottom: 20px;
+}

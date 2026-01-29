@@ -1,0 +1,12 @@
+.center_block {
+    width: 100%;
+    display: flex;
+    vertical-align: middle;
+  	flex-direction: column;
+}
+
+.gis {
+    border: none;
+    border-radius: 10px;
+    height: 100%;
+}

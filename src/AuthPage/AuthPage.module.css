@@ -1,0 +1,149 @@
+.auth_page {
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+
+}
+
+.center_block {
+
+  width: 450px;
+
+}
+
+.input {
+    height: 90px;
+}
+
+.enter {
+    background-color: #84CC8D;
+    border: none;
+    width: 100%;
+    color: white;
+    border-radius: 3px;
+    height: 33px;
+    cursor: pointer;
+}
+
+.header {
+    text-align: center;
+}
+
+.apiError {
+    color: #DD3F4E;
+    visibility: hidden;
+    font-size: 12px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-bottom: 2px;
+}
+
+.telegram {
+    text-align: center;
+    margin-bottom: 0px;
+    margin-top: 2px;
+}
+
+.error_visible {
+    visibility: visible
+}
+
+.register {
+    text-align: center;
+    border: none;
+    background-color: #fff;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+    cursor: pointer;
+    color: #373741;
+    font-size: 12px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+}
+
+.register:hover {
+  text-decoration: underline;
+}
+
+.btn_change {
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    background-color: #84CC8D;
+    justify-content: center;
+
+    cursor: pointer;
+    color: #fff;
+    width: 100%;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-top: 10px;
+}
+
+.error {
+    color: #DD3F4E;
+    visibility: hidden;
+    font-size: 12px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-bottom: 0px;
+
+}
+
+.error_visible {
+    visibility: visible
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 768px) {
+
+
+
+    .center_block {
+
+  width: 400px;
+
+}
+
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 450px) {
+
+
+
+    .center_block {
+
+  width: 350px;
+
+}
+
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 400px) {
+
+
+
+    .center_block {
+
+  width: 320px;
+
+}
+
+}

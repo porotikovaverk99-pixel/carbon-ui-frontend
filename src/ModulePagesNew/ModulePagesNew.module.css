@@ -1,0 +1,278 @@
+.common_block {
+    margin-bottom: 8px;
+    width: 100%;
+    padding: 5px;
+}
+
+.common_values {
+    border: 1px solid #EDEBEB;
+    border-radius: 9px;
+    display: none;
+    padding: 3px 20px 10px 20px;
+}
+
+.common_block_curr .common_values {
+    border: 1px solid #EDEBEB;
+    border-radius: 9px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    display: block;
+}
+
+.add {
+
+    font-size: 14px;
+    background-color: #fff;
+    font-family: sans-serif;
+    color: #018ED7;
+    border: none;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+    margin-bottom: 0px;
+
+
+    cursor: pointer;
+
+}
+
+.plus {
+    font-size: 20px;
+    margin-top: auto;
+    margin-bottom: 5px;
+    color: #018ED7;
+}
+
+.add_group {
+    display: flex;
+    margin-top: 5px;
+}
+
+
+.values {
+    display: flex;
+    margin: 20px;
+}
+
+.block_group {
+    display: flex;
+}
+
+.block_group:first-child {
+  margin-right: 100px;
+}
+
+.header {
+    font-size: 14px;
+    color: #7F7E7F;
+    font-family: sans-serif;
+  	margin: 0;
+  	width: 100%;
+  	white-space: nowrap;
+}
+
+.arrow {
+    border: solid #A3A3A3;
+    border-width: 0 2px 2px 0;
+    display: inline-block;
+    padding: 3px;
+    margin-right: 5px;
+  }
+
+  .up {
+    border: solid #373741;
+    border-width: 0 2px 2px 0;
+    transform: rotate(-135deg);
+    -webkit-transform: rotate(-135deg);
+    margin-top: auto;
+    margin-bottom: 16px;
+  }
+
+  .down {
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    margin-top: auto;
+    margin-bottom: 20px;
+  }
+
+.content {
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #373741;
+
+  	margin: 0;
+  	white-space: nowrap;
+}
+
+.block {
+    height: 45px;
+    border: 1px solid #BEF2BE;
+    border-radius: 9px;
+    padding: 0 12px 0 12px;
+    background-color: #BEF2BE;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.common_block_curr .block {
+    background-color: #BEF2BE;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-color: #C4ECC9;
+}
+
+.block_name {
+    font-size: 15px;
+    color: #373741;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-left: 5px;
+    width: 100%;
+}
+
+.common_block_curr .block_name {
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #000;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+}
+
+.batteryTable {
+    width: 100%;
+    margin-top: 10px;
+    position: relative;
+}
+
+.tableHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.closeButton {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #999;
+    padding: 0 5px;
+}
+
+.closeButton:hover {
+    color: #f00;
+}
+
+.batteryTable table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.batteryTable th, .batteryTable td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.batteryTable th {
+}
+
+.container {
+  margin: 20px 0;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate; /* Для работы border-radius */
+  border-spacing: 0;
+  border: 1px solid #E6E6E6;
+  border-radius: 9px;
+  overflow: hidden; /* Чтобы border-radius применялся к таблице */
+  font-size: 14px;
+  background-color: white;
+}
+
+.table th {
+
+  font-size: 12px;
+    font-family: sans-serif;
+    color: #7F7E7F;
+    font-weight: 300;
+    src: local("Onest Thin"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestThin1602-hint.ttf") format("ttf");
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #E6E6E6;
+}
+
+.table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #E6E6E6;
+  color: #373741;
+}
+
+.table tr:last-child td {
+  border-bottom: none; /* Убираем линию у последней строки */
+}
+
+.clickableRow:hover {
+  background-color: #F8FCFF;
+  cursor: pointer;
+}
+
+.loading,
+.empty {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+  border: 1px solid #E6E6E6;
+  border-radius: 9px;
+  background-color: white;
+}
+
+.error {
+  padding: 20px;
+  text-align: center;
+  color: #d32f2f;
+  border: 1px solid #E6E6E6;
+  border-radius: 9px;
+  background-color: white;
+}
+
+.counter {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.contextMenu {
+  background-color: white;
+  border: 1px solid #E6E6E6;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-width: 120px;
+}
+
+.contextMenuItem {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.contextMenuItem:hover {
+  background-color: #F8FCFF;
+}
+
+.row {
+  transition: background-color 0.2s ease; /* Плавное изменение цвета */
+}
+
+.row:hover {
+}
+

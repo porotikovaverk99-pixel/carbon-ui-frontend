@@ -1,0 +1,318 @@
+/* List.module.css */
+
+.container {
+  margin: 20px 0;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #E6E6E6;
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 14px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Стили для чекбоксов */
+.checkboxCell {
+  width: 50px;
+  padding: 12px 8px !important;
+  text-align: center;
+}
+
+.checkboxContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.customCheckbox {
+  width: 10px;
+  height: 18px;
+  border: 2px solid #d1d5db;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 5px;
+  padding-left: 5px;
+}
+
+.customCheckbox:hover {
+  border-color: #307EC0;
+  background-color: #f8fcff;
+}
+
+.customCheckbox.checked {
+  background-color: #307EC0;
+  border-color: #307EC0;
+}
+
+.customCheckbox.checked::after {
+  content: "✓";
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.checkboxInput {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.expandButton {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid #E6E6E6;
+  background-color: #fff;
+  text-align: center;
+  cursor: pointer;
+  font-size: 14px;
+  color: #373741;
+  font-family: sans-serif;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.expandButton:hover {
+  border-color: #307EC0;
+  background-color: #f8fcff;
+}
+
+.minusButton {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid #307EC0;
+  background-color: #C8E0F6;
+  text-align: center;
+  cursor: pointer;
+  font-size: 14px;
+  color: #373741;
+  font-family: sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.expandedContent {
+  width: 100%;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.expandedRow {
+  margin: 0;
+  padding: 0;
+}
+
+.newContent {
+  border-bottom: 1px solid #C8E0F6;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #F7FCFF;
+}
+
+.vertical_line {
+  border-left: 1px solid #C8E0F6;
+  height: 287px;
+  margin: 0 0px;
+  margin-right: 0px;
+  margin-left: 10px;
+}
+
+/* Заголовки таблицы */
+.table th {
+  background: #f0f9ff;
+  font-size: 12px;
+  font-family: sans-serif;
+  color: #7F7E7F;
+  font-weight: 500;
+  padding: 16px 15px;
+  text-align: left;
+  border-bottom: 1px solid #E6E6E6;
+  position: relative;
+}
+
+.table th:first-child {
+  border-top-left-radius: 11px;
+}
+
+.table th:last-child {
+  border-top-right-radius: 11px;
+}
+
+/* Ячейки таблицы */
+.table td {
+  padding: 16px 15px;
+  text-align: left;
+  color: #373741;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Строки */
+.row {
+  transition: all 0.2s ease;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+  color: #373741;
+  font-family: sans-serif;
+  background-color: white;
+}
+
+.row:hover {
+  background-color: #F8FCFF;
+  cursor: pointer;
+}
+
+.listRow {
+  border-bottom: 1px solid #C8E0F6;
+  background: linear-gradient(135deg, #F7FCFF 0%, #f0f7ff 100%);
+  font-size: 15px;
+  font-family: sans-serif;
+  color: #373741;
+  font-weight: 500;
+}
+
+.listRow:hover {
+  background: linear-gradient(135deg, #E9F6FF 0%, #e3f2fd 100%);
+}
+
+/* Выделенная строка с выбранным чекбоксом */
+.row.selected {
+
+  border-left: 3px solid #307EC0;
+  border-right: 1px solid #C8E0F6;
+}
+
+.row.selected:hover {
+
+}
+
+/* Счетчик выбранных элементов */
+.counter {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #f8fcff 0%, #f0f9ff 100%);
+  border: 1px solid #C8E0F6;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #307EC0;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.counter::before {
+  content: "✓";
+  width: 20px;
+  height: 20px;
+  background: #307EC0;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+/* Состояния загрузки и пустоты */
+.loading,
+.empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: #666;
+  border: 1px solid #E6E6E6;
+  border-radius: 12px;
+  background-color: white;
+  font-size: 16px;
+}
+
+.error {
+  padding: 20px;
+  text-align: center;
+  color: #d32f2f;
+  border: 1px solid #E6E6E6;
+  border-radius: 9px;
+  background-color: white;
+}
+
+/* Контекстное меню */
+.contextMenu {
+  background-color: white;
+  border: 1px solid #E6E6E6;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 160px;
+  overflow: hidden;
+}
+
+.contextMenuItem {
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 14px;
+  color: #373741;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.contextMenuItem:last-child {
+  border-bottom: none;
+}
+
+.contextMenuItem:hover {
+  background: linear-gradient(135deg, #f8fcff 0%, #f0f9ff 100%);
+  color: #307EC0;
+}
+
+
+.table tbody tr {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .table {
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .table th,
+  .table td {
+    padding: 12px 8px;
+  }
+
+  .checkboxCell {
+    width: 40px;
+    padding: 12px 4px !important;
+  }
+
+  .customCheckbox {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.row.clicked {
+ background-color: #D1FFD1;
+  border-left: 3px solid #2196f3; /* Синяя полоска слева */
+}

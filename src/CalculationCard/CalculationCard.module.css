@@ -1,0 +1,294 @@
+/* Базовый размер шрифта для rem */
+html {
+    font-size: 16px;
+}
+
+/* Общие стили карточек */
+.card,
+.new_card {
+    background-color: #fff;
+    border: 1px solid #ECEDEF;
+    border-radius: 10px;
+    padding: clamp(1rem, 3vw, 1.5rem); /* от 16px до 24px */
+    min-height: clamp(300px, 70vh, 450px); /* адаптивная высота */
+    gap: clamp(0.5rem, 2vw, 0.9rem); /* от 8px до 14px */
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: border 0.2s ease;
+    -webkit-box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+-moz-box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+}
+
+.new_card {
+    height: -webkit-fill-available;
+    padding-top: 140px;
+}
+
+.card:hover,
+.new_card:hover {
+    /* 👇 НОВЫЙ ЭФФЕКТ: Лёгкое приподнятие + мягкая тень */
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.04),
+        0 2px 6px rgba(0, 0, 0, 0.03);
+
+    /* 👇 Лёгкое масштабирование — на 1–2% — чтобы чувствовалось, но не ломало макет */
+    transform: translateY(-1px) scale(1.01);
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.values {
+    display: flex;
+    gap: 14px;
+}
+
+.valuesBlock {
+    gap: 14px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 14px;
+}
+
+
+
+.head {
+    height: clamp(1.5rem, 4vw, 2rem); /* ~24-32px */
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Изображения */
+.image {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.newImage {
+    width: clamp(70%, 80vw, 120px);
+    max-width: 150px;
+    margin: 0 auto;
+    display: block;
+}
+
+/* Основной текст */
+.text {
+    font-size: 16px;
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    color: #1C1C1C;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* Заголовок */
+.header {
+    margin: 0;
+    padding: 0;
+    font-size: 16px; /* от 16px до 20px */
+    font-family: 'Onest', sans-serif;
+    color: #040421;
+}
+
+/* Изображение */
+.image {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.newImage {
+    width: clamp(70%, 85vw, 75%);
+    max-width: 150px;
+    display: block;
+    margin: 0 auto; /* 🔥 центрирует изображение по горизонтали */
+}
+
+
+/* Статус-бейдж */
+.status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #D6F8E9;
+    font-size: clamp(0.875rem, 2vw, 0.9rem); /* ~14px, но адаптивно */
+    font-family: 'Onest', sans-serif;
+    font-weight: 400; /* Regular */
+    color: #23B97A;
+    border-radius: 20px;
+    padding: clamp(0.25rem, 1vw, 0.5rem) clamp(0.75rem, 3vw, 1rem); /* адаптивные отступы */
+    white-space: nowrap;
+    margin: 0;
+}
+
+/* Основной текст */
+.text {
+    font-size: clamp(0.875rem, 2vw, 0.9rem); /* ~14px */
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    color: #1C1C1C;
+    margin: 0;
+    padding: 0;
+}
+
+/* Группа кнопки "Добавить" */
+.add_group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+/* Кнопка "Добавить" */
+.add {
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    background-color: transparent;
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    color: #018ED7;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+/* Плюсик */
+.plus {
+    font-size: clamp(1.25rem, 4vw, 1.5rem); /* от 20px до 24px */
+    color: #018ED7;
+}
+
+
+/* Группа измерений */
+.measureGroup {
+    display: flex;
+    gap: clamp(0.5rem, 2vw, 0.9rem);
+    margin-top: clamp(0.5rem, 2vw, 1rem);
+}
+
+/* Верхняя часть измерения */
+.measureTop {
+    background-color: #BEF2BE;
+    border: 1px solid #BEF2BE;
+    border-radius: 3px 3px 0 0;
+    height: clamp(1.5rem, 4vw, 2rem); /* ~24-32px */
+    padding: clamp(0.1rem, 1vw, 0.3rem) clamp(0.5rem, 2vw, 0.8rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(0.875rem, 2vw, 0.9rem);
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    color: #1C1C1C;
+    min-width: 30px;
+    box-sizing: border-box;
+}
+
+/* Нижняя часть измерения */
+.measureBottom {
+    border: 1px solid #ECEDEF;
+    border-radius: 0 0 3px 3px;
+    border-top: none;
+    height: clamp(1.5rem, 4vw, 2rem);
+    padding: clamp(0.1rem, 1vw, 0.3rem) clamp(0.5rem, 2vw, 0.8rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(0.8125rem, 2vw, 0.875rem); /* ~13px */
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    color: #1C1C1C;
+    min-width: 30px;
+    box-sizing: border-box;
+}
+
+/* Линии */
+.line {
+    margin-bottom: 5px;
+    border: 1px solid #fff;
+}
+
+.blockLine {
+    margin-top: clamp(0.5rem, 2vw, 1rem);
+}
+
+/* Кнопка "Перейти" */
+.btnTo {
+    border: none;
+    background-color: #31ADEE;
+    font-size: clamp(0.8125rem, 2vw, 0.9rem); /* ~13px */
+    cursor: pointer;
+    color: #fff;
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    padding: clamp(0.4rem, 1.5vw, 0.6rem) clamp(1rem, 3vw, 1.2rem);
+    border-radius: 5px;
+    margin: 0 0 0 auto;
+    display: block;
+}
+
+/* Таблица */
+.table {
+    margin-top: clamp(1rem, 3vw, 1.5rem);
+    width: 100%;
+    font-size: clamp(0.875rem, 2vw, 0.9rem);
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 768px) {
+
+
+
+    /* Заголовок */
+.header {
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    font-family: 'Onest', sans-serif;
+    color: #040421;
+}
+
+
+.measureTop {
+
+    font-size: 13px;
+
+}
+
+/* Нижняя часть измерения */
+.measureBottom {
+
+    font-size: 13px;
+
+}
+
+    .info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.values {
+    display: flex;
+    gap: 10px;
+}
+
+.valuesBlock {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+
+}

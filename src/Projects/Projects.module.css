@@ -1,0 +1,20 @@
+.back {
+    margin-bottom: 20px;
+}
+
+.projects {
+
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 768px) {
+
+    /* Заголовок */
+.tabs {
+
+    display: none;
+
+}
+
+
+}

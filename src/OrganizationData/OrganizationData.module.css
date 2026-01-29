@@ -1,0 +1,176 @@
+
+.main_block {
+}
+
+.btn_save {
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    background-color: #84CC8D;
+    justify-content: center;
+    margin-top: 5px;
+    cursor: pointer;
+    color: #fff;
+    width: 200px;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+}
+
+.btn_change {
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    background-color: #84CC8D;
+    justify-content: center;
+    margin-top: 5px;
+    cursor: pointer;
+    color: #fff;
+    width: 200px;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+}
+
+.btn_cancel {
+    text-align: center;
+    border: 1px solid #E7E7E7;
+    border-radius: 3px;
+    background-color: #fff;
+    justify-content: center;
+    margin-top: 5px;
+    cursor: pointer;
+    color: #373741;
+    width: 200px;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-left: 16px;
+}
+
+.content {
+    margin-bottom: 24px;
+    text-align: left;
+    margin-top: 0px;
+
+}
+
+.contentModal {
+    margin-bottom: 2px;
+}
+
+.error {
+    color: #DD3F4E;
+    visibility: hidden;
+    font-size: 12px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-bottom: 0px;
+
+}
+
+.error_visible {
+    visibility: visible
+}
+
+.data {
+    background-color: #F5FAFF;
+    padding: 24px;
+    padding-bottom: 12px;
+}
+
+.address_data_left {
+    background-color: #F5FAFF;
+    padding: 24px;
+    padding-bottom: 12px;
+    margin-top: 24px;
+    width: 100%;
+    margin-right: 12px;
+}
+
+.address_data_right {
+    background-color: #F5FAFF;
+    padding: 24px;
+    padding-bottom: 12px;
+    margin-top: 24px;
+    width: 100%;
+    margin-left: 12px;
+}
+
+.common_address_data {
+    display: flex;
+}
+
+.text_info {
+    margin-top: 0px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+    color: #686773;
+}
+
+/* Стили для контейнера с полем ввода и подсказками */
+.inn_input_container {
+  position: relative;
+  width: 100%;
+}
+
+.suggestions_list {
+  position: absolute;
+  top: 100%; /* Это привязывает верх списка к низу инпута */
+  left: 0;
+  right: 0;
+  margin-top: 2px; /* Уменьшите это значение (было 4px) */
+  max-height: 300px;
+  overflow-y: auto;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.suggestion_item {
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.suggestion_item:hover {
+  background-color: #f5f5f5;
+}
+
+.suggestion_name {
+  font-weight: 400;
+  margin-bottom: 4px;
+}
+
+.suggestion_details {
+  font-size: 0.85em;
+  color: #666;
+}
+
+.btn_back {
+    margin-right: 10px;
+    width: 200px;
+    height: 40px;
+    border: 1px solid #000;
+    cursor: pointer;
+    border: 1px solid #E7E7E7;
+    color: #373741;
+    background-color: #fff;
+    border-radius: 3px;
+}

@@ -1,0 +1,43 @@
+.block_date {
+    color: #1F1F1F;
+    font-size: 15px;
+    margin-top: 0;
+    font-family: sans-serif;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf")
+}
+
+.value_temperature {
+    color: #1F1F1F;
+    font-size: 26px;
+    font-family: sans-serif;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+    margin-right: 0px;
+}
+
+.desc_temperature {
+    color: #7F7E7F;
+    font-size: 14px;
+    font-family: sans-serif;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+    margin-left: 0px;
+}
+
+.block_temperature {
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    height: 60px;
+
+}
+
+.right_top_block {
+    display: flex;
+  	flex-direction: column;
+  	height: 100%;
+}

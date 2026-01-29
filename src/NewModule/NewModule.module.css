@@ -1,0 +1,198 @@
+.common_block {
+    display: flex;
+    width: 100%;
+    margin-bottom: 30px;
+    height: 100vh;
+    margin-top: 18px;
+}
+
+.right_block {
+    width: 100%;
+    height: 100%;
+}
+
+.right_block1 {
+    width: 60%;
+    height: 100%;
+    margin-left: 24px;
+}
+
+.modal {
+    width: 1000px;
+}
+
+.buttons {
+    display: flex;
+    margin-top: 30px;
+}
+
+.back_btn {
+    margin-right: 10px;
+    width: 200px;
+    height: 35px;
+    border: 1px solid #000;
+    cursor: pointer;
+    border: 1px solid #E7E7E7;
+    color: #373741;
+    background-color: #fff;
+    border-radius: 3px;
+}
+
+.modal_btn {
+    margin-top: 10px;
+    width: 100%;
+    height: 35px;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+    background-color: #84CC8D;
+    color: #fff;
+}
+
+
+
+.left_block {
+    width: 100%;
+    height: 100%;
+}
+
+.left_block1 {
+    width: 100%;
+    height: 100%;
+}
+
+.pages {
+    width: 100%;
+}
+
+.inputs {
+    display: flex;
+    width: 100%;
+    margin-bottom: 0px;
+}
+
+.hr {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #97BDEB;
+}
+
+.header_block {
+  display: flex;
+  align-items: center; /* Выравнивание по вертикали */
+}
+
+.arrow {
+  display: inline-block;
+  width: 9px;          /* Ширина стрелки */
+  height: 9px;         /* Высота стрелки */
+  border-top: 2px solid black;
+  border-left: 2px solid black;
+  transform: rotate(-45deg);
+  margin-right: 6px;        /* Отступ справа от стрелки */
+  /* Добавляем отступ вниз, чтобы приподнять стрелку */
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+
+.back {
+    height: 30px;
+    margin-right: 5px;
+    background-color: #84CC8D;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+
+}
+
+.inputRow {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 8px;
+    width: 100%;
+
+}
+
+.inputField {
+    flex-grow: 1;
+    margin-right: 10px;
+}
+
+.addButton, .removeButton {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: none;
+    background: #f0f0f0;
+    color: #555;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.addButton:hover {
+    background: #84CC8D;
+    color: white;
+}
+
+.removeButton {
+    background: #f0f0f0;
+}
+
+.right_top_block {
+    height: 45%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.right_bottom_block {
+    height: 46%;
+    margin-top: 75px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.image {
+    margin-top: 30px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.image_text {
+    color: #7F7E7F;
+    font-size: 16px;
+    src: local("Onest Medium"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestMedium1602-hint.ttf") format("ttf");
+}
+
+.removeButton:hover {
+    background: #f44336;
+    color: white;
+}
+
+.hidden {
+    display: none;
+}
+
+.btn {
+    margin-top: 30px;
+}
+
+.img {
+    visibility: visible;
+}
+
+
+.line_chart {
+    visibility: visible;
+}

@@ -1,0 +1,8 @@
+
+.right_block {
+    width: 710px;
+    margin-left: 24px;
+    display: flex;
+  	flex-direction: column;
+  	height: 100%;
+}

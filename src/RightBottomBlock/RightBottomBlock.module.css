@@ -1,0 +1,7 @@
+
+.right_bottom_block {
+    display: flex;
+  	flex-direction: column;
+  	height: 50%;
+  	margin-top: 24px;
+}

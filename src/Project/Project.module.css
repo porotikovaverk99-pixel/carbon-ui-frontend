@@ -1,0 +1,128 @@
+.content {
+    background-color: #fff;
+    margin: 0px;
+    padding: 0px;
+    margin-top: -16px;
+    border: 1px solid #ECEDEF;
+    border-radius: 0px 0px 10px 10px;
+    height: 100%;
+    padding: 25px;
+    box-shadow: inset;
+    -webkit-box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+-moz-box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+box-shadow: 0px 0px 10px -1px rgba(34, 60, 80, 0.07);
+
+.name {
+    font-size: 15px;
+}
+
+}
+
+.head {
+    margin-bottom: 20px;
+    display: flex;
+    height: 20px;
+    align-items: center;
+    margin-left: 0px;
+    gap: 10px;
+}
+
+.projects {
+    margin-top: 5px;
+    width: 100%;
+    height: 100%;
+}
+
+.status {
+    display: inline-block; /* или inline-flex */
+    background-color: #D6F8E9;
+    font-size: 14px;
+    font-family: sans-serif, local("Onest Regular");
+    color: #23B97A;
+    border-radius: 20px;
+    padding: 4px 12px !important; /* Увеличьте горизонтальные отступы */
+    margin: 0px;
+    white-space: nowrap; /* Запрет переноса текста */
+
+    /* Оптимизация загрузки шрифта (исправленная версия) */
+    font-family: 'Onest', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.cards {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cardGroup {
+    display: flex;
+    gap: 16px;
+}
+
+.back {
+
+  cursor: pointer;
+
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 768px) {
+
+    .content {
+
+    margin-top: -16px;
+
+    padding: 14px;
+
+}
+
+    .head {
+    margin-bottom: 18px;
+    display: flex;
+    height: 20px;
+    align-items: center;
+    margin-left: 0px;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+}
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 500px) {
+
+    .content {
+
+    margin-top: 14px;
+    padding: 12px;
+    padding-top: 0px;
+    border-radius: 10px 10px 10px 10px;
+
+
+}
+
+
+
+    .status {
+
+    font-size: 13px;
+
+}
+
+    .name {
+    font-size: 14px;
+}
+
+    .back {
+
+  cursor: pointer;
+  width: 28px;
+
+}
+
+}
+
+

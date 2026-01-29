@@ -1,0 +1,107 @@
+
+.main_block {
+
+}
+
+.btn_save {
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    background-color: #84CC8D;
+    justify-content: center;
+    margin-left: 10px;
+    cursor: pointer;
+    color: #fff;
+    width: 200px;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+}
+
+.btns {
+    display: flex;
+}
+
+.btn_save_email {
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    background-color: #84CC8D;
+    justify-content: center;
+    margin-top: 5px;
+    cursor: pointer;
+    color: #fff;
+    width: 200px;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-left: 16px;
+}
+
+.btn_change {
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    background-color: #84CC8D;
+    justify-content: center;
+
+    cursor: pointer;
+    color: #fff;
+    width: 100%;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+}
+
+.btn_cancel {
+    text-align: center;
+    border: 1px solid #E7E7E7;
+    border-radius: 3px;
+    background-color: #fff;
+    justify-content: center;
+
+    cursor: pointer;
+    color: #373741;
+    width: 200px;
+    height: 40px;
+    font-size: 13px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-left: 10px;
+}
+
+.content {
+    margin-bottom: 12px;
+}
+
+.contentModal {
+    margin-bottom: 2px;
+}
+
+.error {
+    color: #DD3F4E;
+    visibility: hidden;
+    font-size: 12px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    margin-bottom: 0px;
+
+}
+
+.error_visible {
+    visibility: visible
+}
+

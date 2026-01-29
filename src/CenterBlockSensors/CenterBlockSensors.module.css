@@ -1,0 +1,9 @@
+.center_block_sensors {
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100%;
+    min-height: 0;
+    width: 60%;
+}

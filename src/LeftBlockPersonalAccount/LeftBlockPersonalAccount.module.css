@@ -1,0 +1,18 @@
+
+.left_block {
+    width: 340px;
+    margin-right: 24px;
+    margin-bottom: 51px;
+}
+
+
+/* === МЯГКАЯ АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ (768px и меньше) === */
+@media (max-width: 768px) {
+
+    .left_block {
+    width: 100%;
+    margin-right: 0px;
+    margin-bottom: 12px;
+}
+
+}

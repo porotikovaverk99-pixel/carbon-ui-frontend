@@ -1,0 +1,17 @@
+.average_block {
+    padding: 5px 25px 5px 25px;
+    border: 1px solid #EDEBEB;
+    border-radius: 10px;
+}
+
+.hr {
+
+    width: 100%;
+    margin-top: auto;
+    display: flex;
+    margin-bottom: 0px;
+    background-color: #DEDEDE;
+    height: 1px;
+    border: none;
+
+}

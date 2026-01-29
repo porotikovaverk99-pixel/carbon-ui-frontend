@@ -1,0 +1,495 @@
+.calculator {
+    padding-top: 20px;
+    gap: 20px;
+    margin: 0 auto;
+    display: flex;
+    width: 100%
+}
+
+.left {
+    width: 100%;
+}
+
+.right {
+    width: 100%;
+}
+
+.loading {
+    text-align: center;
+    padding: 40px;
+    font-size: 15px;
+    color: #666;
+}
+
+.formContainer {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.calcForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+/* Секции */
+.section {
+    border-radius: 8px;
+    background: white;
+    overflow: hidden;
+}
+
+.sectionSummary {
+    padding: 0px 20px;
+    background: #f8f9fa;
+    cursor: pointer;
+    font-size: 16px;
+    color: #2c3e50;
+    list-style: none;
+    transition: background-color 0.2s;
+    background-color: #BEF2BE;
+    display: flex;
+    align-items: center;
+    min-height: 50px;
+}
+
+.block_name {
+    font-size: 15px;
+    color: #373741;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+       /* Если не получилось, загрузит woff2 */
+       url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    width: 100%;
+}
+
+.sectionSummary:hover {
+    background-color: #A8E6A8;
+}
+
+.sectionSummary::-webkit-details-marker {
+    display: none;
+}
+
+.sectionContent {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border: 1px solid #E6E6E6;
+    border-top: none;
+    border-radius: 0px 0px 8px 8px;
+}
+
+.inputRow {
+    display: flex;
+    gap: 16px;
+}
+
+/* Fieldset стили */
+.fieldset {
+    border: 1px solid #E6E6E6;
+    border-radius: 8px;
+    padding: 20px;
+    background: #fafbfc;
+    margin: 8px 0;
+}
+
+.legend {
+    color: #2c3e50;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 12px;
+    display: block;
+}
+
+/* Строки с элементами */
+.fertRow {
+    display: flex;
+    gap: 12px;
+    margin: 12px 0;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 20px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #E6E6E6;
+}
+
+.fertInputs {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.cropRow {
+    display: flex;
+    gap: 12px;
+    margin: 12px 0;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 20px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #E6E6E6;
+}
+
+.cropInputs {
+    display: flex;
+    gap: 8px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.arableRow {
+    display: flex;
+    gap: 12px;
+    margin: 12px 0;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 20px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #E6E6E6;
+}
+
+.arableInputs {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.smallInput {
+    width: 120px !important;
+}
+
+.range {
+    color: #6c757d;
+    font-size: 13px;
+    font-style: italic;
+    white-space: nowrap;
+    align-self: center;
+}
+
+/* Кнопки */
+.delRow {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 9px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    height: fit-content;
+    transition: background-color 0.2s;
+    align-self: center;
+}
+
+.delRow:hover {
+    background: #c0392b;
+}
+
+.addButton {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 8px 0;
+    font-size: 14px;
+    transition: background-color 0.2s;
+    align-self: flex-start;
+}
+
+.addButton:hover {
+    background: #2980b9;
+}
+
+.submitButton {
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    background-color: #84CC8D;
+    justify-content: center;
+    margin-top: 5px;
+    cursor: pointer;
+    color: #fff;
+    width: 200px;
+    height: 40px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.submitButton:hover:not(:disabled) {
+    background-color: #6BBF75;
+}
+
+.submitButton:disabled {
+    background: #95a5a6;
+    cursor: not-allowed;
+}
+
+/* Вывод результата */
+.output {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0;
+    border: 1px solid #E6E6E6;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+/* Стрелки */
+.arrow {
+    border: solid #A3A3A3;
+    border-width: 0 2px 2px 0;
+    display: inline-block;
+    padding: 3px;
+    margin-left: auto;
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    margin-bottom: 0px;
+}
+
+.section[open] .arrow {
+    border: solid #373741;
+    border-width: 0 2px 2px 0;
+    transform: rotate(-135deg);
+    -webkit-transform: rotate(-135deg);
+    margin-bottom: 0px;
+}
+
+.section[open] .block_name {
+    color: #000;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .calculator {
+        padding: 10px;
+        max-width: 100%;
+    }
+
+    .sectionContent {
+        padding: 16px;
+    }
+
+    .inputRow {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .fertRow,
+    .cropRow,
+    .arableRow {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .fertInputs,
+    .cropInputs,
+    .arableInputs {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .smallInput {
+        width: 100% !important;
+    }
+
+    .fieldset {
+        padding: 16px;
+    }
+
+    .delRow {
+        align-self: flex-end;
+    }
+}
+
+/* Убедимся, что стили не влияют на другие компоненты */
+.calculator input,
+.calculator select,
+.calculator textarea {
+    box-sizing: border-box;
+}
+
+.calculator * {
+    box-sizing: border-box;
+}
+
+/* Группа кнопки "Добавить" */
+.add_group {
+    display: flex;
+    align-items: center;
+    height: 20px;
+    gap: 0.4rem;
+
+}
+
+/* Кнопка "Добавить" */
+.add {
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    background-color: transparent;
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: #018ED7;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+/* Плюсик */
+.plus {
+    font-size: clamp(1rem, 4vw, 1.25rem); /* от 20px до 24px */
+    color: #018ED7;
+    margin-bottom: 26px;
+}
+
+/* Группа кнопки "Добавить" */
+.del_group {
+    display: flex;
+    align-items: center;
+    height: 20px;
+    gap: 0.4rem;
+
+}
+
+/* Кнопка "Добавить" */
+.del {
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    background-color: transparent;
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: #e74c3c;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+/* Плюсик */
+.minus {
+    font-size: 11px;
+    color: #e74c3c;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.resultsContainer {
+    margin-top: 20px;
+}
+
+.resultSection {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.resultTitle {
+    margin: 0 0 15px 0;
+    color: #2c3e50;
+    font-size: 15px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+        url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    width: 100%;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
+    font-weight: 500;
+}
+
+.resultSubtitle {
+    margin: 15px 0 10px 0;
+    color: #34495e;
+    font-size: 14px;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+        url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    font-weight: 500;
+}
+
+.resultRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.resultRow:last-child {
+    border-bottom: none;
+}
+
+.resultRow p {
+    margin: 0;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+        url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    font-size: 14px;
+    color: #373741;
+}
+
+.resultValue {
+    font-weight: bold;
+    color: #2980b9;
+}
+
+.totalLabel {
+    font-weight: bold;
+    font-size: 15px;
+    color: #373741;
+}
+
+.totalValue {
+    font-weight: bold;
+    font-size: 16px;
+    color: #27ae60;
+}
+
+.resultSubsection {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 5px;
+    border-left: 3px solid #3498db;
+}
+
+.errorMessage {
+    background-color: #ffeaea;
+    border: 1px solid #ff6b6b;
+    border-radius: 5px;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+.errorMessage p {
+    margin: 0;
+    color: #d63031;
+    font-family: sans-serif;
+    src: local("Onest Regular"),
+        url("../fonts/OnestRegular1602-hint.ttf") format("ttf");
+    font-size: 14px;
+}
+
